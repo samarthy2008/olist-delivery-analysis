@@ -17,3 +17,10 @@ Analysis of ~100,000 orders from Olist, a Brazilian e-commerce marketplace (2016
 ## Data
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce) on Kaggle. Raw files are not included in this repo. Download them and place the CSVs in `data/raw/`.
+
+## Early findings
+
+- **Delivered orders analyzed:** 96,470
+- **On-time rate:** 93.2% of delivered orders arrived by the estimated date.
+- **Average delivery time:** 12.6 days from purchase to delivery.
+
