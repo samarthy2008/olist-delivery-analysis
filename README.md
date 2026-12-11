@@ -1,2 +1,19 @@
 # Olist Delivery Analysis
-SQL and Python analysis of late deliveries and customer reviews in 100,000 marketplace orders
+
+Analysis of ~100,000 orders from Olist, a Brazilian e-commerce marketplace (2016–2018), looking at delivery performance and its effect on customer satisfaction. Using SQL and Python
+
+## Questions
+
+1. **How reliable is delivery?** What share of orders arrive by the estimated delivery date, and has that improved or worsened over time?
+2. **Where do delays happen?** Which customer states, seller states, and product categories have the longest delivery times?
+3. **Do late deliveries hurt reviews?** How much lower are review scores for late orders, and does the score drop further the later an order arrives?
+
+## Metrics
+
+- **On-time rate:** share of delivered orders where `order_delivered_customer_date` is on or before `order_estimated_delivery_date`.
+- **Average delivery days:** average days from `order_purchase_timestamp` to `order_delivered_customer_date`.
+- **Review score by delay:** average `review_score` grouped by delay bucket (on time, 1–3 days late, 4–7 days late, 8+ days late).
+
+## Data
+
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce) on Kaggle. Raw files are not included in this repo. Download them and place the CSVs in `data/raw/`.
