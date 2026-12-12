@@ -2,6 +2,18 @@
 
 Analysis of ~100,000 orders from Olist, a Brazilian e-commerce marketplace (2016–2018), looking at delivery performance and its effect on customer satisfaction. Using SQL and Python
 
+## Key findings
+
+1. **Delivery is mostly reliable:** 93.2% of delivered orders arrived by the estimated date, with an average delivery time of 12.6 days.
+2. **Delays are geographic:** customers in RR, AP, and AM wait 26.4 to 29.4 days, versus 8.8 days in SP.
+3. **Late deliveries hurt reviews:** on-time orders average 4.29 stars, while orders 8+ days late average 1.70.
+
+## Recommendations
+
+- Set more realistic delivery estimates for the slowest states so customers' expectations match reality.
+- Prioritize carrier and logistics improvements in the slowest regions, since late orders there drive the lowest reviews.
+- Track the on-time rate monthly and investigate any month where it drops sharply.
+
 ## Questions
 
 1. **How reliable is delivery?** What share of orders arrive by the estimated delivery date, and has that improved or worsened over time?
@@ -44,3 +56,20 @@ Orders that arrive on time average 4.29 stars, while orders 8+ days late average
 - **Slowest customer states:** RR, AP, and AM average 26.4 to 29.4 days, compared with 8.8 days in SP.
 - **Seller location:** orders from sellers in MA are slowest (17.7 days), while orders from RS are fastest (11.5 days).
 - **Slowest product categories:** office_furniture and fashion_shoes average 18.2 days, versus 12.5 days overall.
+
+## Has on-time delivery improved over time?
+
+![On-time delivery rate by purchase month](on_time_by_month.png)
+
+On-time rate ranged from 99.2% (October 2016) to 81.0% (March 2018). The weakest months were February and March of 2018, when up to 19% of orders arrived late.
+
+## How to reproduce
+
+1. Download the [dataset](https://www.kaggle.com/olistbr/brazilian-ecommerce) and place the CSVs in `data/raw/`.
+2. Install the packages: `pip install -r requirements.txt`
+3. Run `notebooks/02_load_database.ipynb` to build the SQLite database.
+4. Run the other notebooks in order. Each one reads its query from the `sql/` folder.
+
+## Tools
+
+Python, pandas, SQLite, SQL, matplotlib
