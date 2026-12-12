@@ -37,3 +37,10 @@ Analysis of ~100,000 orders from Olist, a Brazilian e-commerce marketplace (2016
 
 Orders that arrive on time average 4.29 stars, while orders 8+ days late average 1.70.
 
+## Where do delays happen?
+
+![Delivery time by customer state and product category](delivery_by_location.png)
+
+- **Slowest customer states:** RR, AP, and AM average 26.4 to 29.4 days, compared with 8.8 days in SP.
+- **Seller location:** orders from sellers in MA are slowest (17.7 days), while orders from RS are fastest (11.5 days).
+- **Slowest product categories:** office_furniture and fashion_shoes average 18.2 days, versus 12.5 days overall.
